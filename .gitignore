@@ -1,0 +1,20 @@
+# Large model files - uploaded to HuggingFace instead
+model/
+experiments/
+checkpoints/
+*.nemo
+*.pt
+*.zip
+.cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Submission files
+submission/
+submission.zip
